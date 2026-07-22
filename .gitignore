@@ -1,0 +1,32 @@
+# Build directories
+build/
+*.o
+*.bin
+*.elf
+*.map
+*.srec
+
+# ESP-IDF specific
+sdkconfig
+sdkconfig.defaults
+sdkconfig.old
+.flash_args
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
