@@ -1,32 +1,15 @@
-# Build directories
+# ESP-IDF build output
 build/
-*.o
-*.bin
-*.elf
-*.map
-*.srec
 
-# ESP-IDF specific
-sdkconfig
-sdkconfig.defaults
+# ESP-IDF sdkconfig backup
 sdkconfig.old
-.flash_args
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
+# ESP-IDF framework (install separately)
+esp-idf/
 
-# IDE
-.vscode/
-.idea/
+# OS files
+Thumbs.db
+.DS_Store
 *.swp
 *.swo
 *~
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
